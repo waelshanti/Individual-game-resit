@@ -1,243 +1,173 @@
 # Depths of Fortune
 
-An underwater adventure game built in Unity where players explore the depths, collect treasures, and survive against aquatic predators.
-
-![Depths of Fortune](Assets/UnderwaterBG.png)
+An underwater adventure game built with Unity, featuring dynamic platforming, aquatic creatures, and immersive underwater mechanics.
 
 ## 🎮 Game Overview
 
-**Depths of Fortune** is a 3D underwater exploration game featuring:
-- **Underwater exploration** with realistic water physics
-- **Treasure hunting** - collect coins and valuable items
-- **Survival mechanics** - manage oxygen levels and health
-- **Dynamic AI** - encounter sharks, dolphins, and other sea creatures
-- **Multiple levels** - explore different underwater environments
-- **Procedural platform generation** - unique gameplay experiences
+Depths of Fortune is a 2D platformer set in the mysterious depths of the ocean. Players navigate through underwater environments, avoiding dangerous sea creatures while collecting treasures and managing oxygen levels.
 
-## 🚀 Quick Start
+## ✨ Features
+
+### Core Gameplay
+- **Underwater Movement**: Fluid swimming mechanics with realistic underwater physics
+- **Oxygen Management**: Strategic oxygen consumption and bubble collection
+- **Health System**: Player health management with damage from sea creatures
+- **Checkpoint System**: Automatic save points throughout levels
+
+### Aquatic Environment
+- **Diverse Sea Life**: Multiple fish species with unique behaviors
+- **Dynamic Platforms**: Bouncy platforms and moving obstacles
+- **Underwater Atmosphere**: Realistic underwater fog and lighting effects
+- **Coral Reefs**: Beautiful underwater scenery and decorative elements
+
+### Game Mechanics
+- **Coin Collection**: Collect coins for points and achievements
+- **Level Progression**: Multiple levels with increasing difficulty
+- **Enemy AI**: Intelligent sea creatures that pose threats to the player
+- **Audio System**: Immersive underwater sound effects and background music
+
+## 🎯 Gameplay Elements
+
+### Player Abilities
+- Swimming in all directions
+- Oxygen bubble collection
+- Health pickup collection
+- Platform interaction
+
+### Enemies & Obstacles
+- Sharks with aggressive AI
+- Dolphins with dynamic movement patterns
+- Various fish species
+- Damage triggers and traps
+
+### Collectibles
+- Coins for scoring
+- Oxygen bubbles for survival
+- Health pickups for recovery
+
+## 🛠️ Technical Details
+
+### Unity Version
+- Unity 2022.3 LTS or later
+- Universal Render Pipeline (URP)
+- TextMesh Pro for UI elements
+
+### Key Scripts
+- `PlayerController.cs` - Main player movement and controls
+- `OxygenManager.cs` - Oxygen system management
+- `HealthManager.cs` - Health and damage system
+- `AudioManager.cs` - Sound effects and music
+- `Level2Generator.cs` - Procedural level generation
+- `UIManager.cs` - User interface management
+
+### Assets Included
+- 3D aquatic models (fish, coral, rocks, shells)
+- Audio files (background music, sound effects)
+- TextMesh Pro fonts and materials
+- Unity URP settings and profiles
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- **Unity 2022.3 LTS or later** (tested with Unity 2022.3.20f1)
-- **Universal Render Pipeline (URP)** - included in project
-- **Input System Package** - required for controls
-- **Minimum 8GB RAM** recommended
-- **Graphics card** supporting DirectX 11 or OpenGL 4.1
+- Unity 2022.3 LTS or later
+- Git (for version control)
 
 ### Installation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/yourusername/depths-of-fortune.git
+   ```
 
-1. **Clone or download** this repository
-2. **Open Unity Hub** and click "Add"
-3. **Select the project folder** "Depths of Fortune NEW"
-4. **Open the project** in Unity
-5. **Wait for Unity to import** all assets and packages
-6. **Open the MainMenu scene** from `Assets/Scenes/MainMenu.unity`
-7. **Press Play** to start the game
+2. Open Unity Hub and add the project folder
 
-### Controls
+3. Open the project in Unity
 
-| Action | PC Controls | Gamepad |
-|--------|-------------|---------|
-| **Move** | WASD | Left Stick |
-| **Jump** | Space | A Button |
-| **Sprint** | Left Shift | Left Trigger |
-| **Crouch** | Left Ctrl | Right Trigger |
-| **Pause** | Escape | Start Button |
+4. Navigate to `Assets/Scenes/MainMenu.unity` to start the game
 
-## 🏗️ Project Structure
+### Building the Game
+1. Open Unity and load the project
+2. Go to `File > Build Settings`
+3. Add the scenes in the following order:
+   - MainMenu
+   - Level1
+   - Level2
+4. Select your target platform
+5. Click "Build"
+
+## 🎮 Controls
+
+### Keyboard Controls
+- **WASD** or **Arrow Keys**: Move the player
+- **Space**: Jump/Swim upward
+- **Escape**: Pause menu
+
+### Gamepad Support
+- **Left Stick**: Movement
+- **A Button**: Jump/Swim
+- **Start Button**: Pause
+
+## 📁 Project Structure
 
 ```
 Assets/
-├── Scenes/                 # Game scenes
-│   ├── MainMenu.unity     # Main menu
-│   ├── Level1.unity       # First level
-│   └── Level2.unity       # Second level
-├── Scripts/               # Core game scripts
-├── Audio/                 # Sound effects and music
-├── Materials/             # Materials and shaders
-├── AquaticModels/         # 3D models and prefabs
-├── SkySeries Freebie/     # Skybox assets
-└── TextMesh Pro/          # UI text system
+├── AquaticModels/          # 3D models and prefabs
+│   ├── Animator/           # Animation controllers
+│   ├── Models/             # FBX model files
+│   └── Prefabs/            # Game object prefabs
+├── Audio/                  # Sound effects and music
+├── Scenes/                 # Game levels and menus
+├── Scripts/                # C# scripts
+├── Settings/               # URP and project settings
+└── TextMesh Pro/           # Text rendering assets
 ```
 
-## 🎯 Core Gameplay Systems
+## 🎨 Art Assets
 
-### Player Systems
-- **PlayerController.cs** - Movement, jumping, swimming mechanics
-- **HealthManager.cs** - Health system with damage and healing
-- **OxygenManager.cs** - Oxygen management underwater
-- **CoinManager.cs** - Treasure collection system
+The game features a variety of underwater-themed assets:
+- **Marine Life**: Fish, sharks, dolphins, turtles, and more
+- **Environment**: Coral reefs, rocks, seaweed, shells
+- **Effects**: Underwater fog, bubble effects, lighting
 
-### AI Systems
-- **Shark.cs** - Predator AI with chase, attack, and retreat behaviors
-- **Dolphin.cs** - Friendly AI with swimming patterns
-- **FishTrap.cs** - Hazard system
+## 🔧 Development
 
-### Level Systems
-- **PlatformGenerator.cs** - Procedural platform generation
-- **Level2Generator.cs** - Advanced level generation
-- **CheckpointManager.cs** - Save point system
+### Adding New Features
+1. Create new scripts in the `Assets/Scripts/` folder
+2. Follow the existing naming conventions
+3. Update this README with new features
 
-### UI Systems
-- **UIManager.cs** - Main UI management
-- **Level2UIManager.cs** - Level-specific UI
-- **AudioManager.cs** - Sound system management
+### Audio Integration
+- Place audio files in `Assets/Audio/`
+- Use the `AudioManager` for sound effect playback
+- Configure audio settings in the project settings
 
-## 🎨 External Assets Used
+## 📝 License
 
-### Skybox Assets
-- **SkySeries Freebie** by Polyhaven
-  - Location: `Assets/SkySeries Freebie/`
-  - Contains: HDRI skyboxes for underwater atmosphere
-  - License: CC0 (Public Domain)
-  - Usage: Background skyboxes for underwater scenes
-
-### Audio Assets
-- **Mixkit Sound Effects** (mixkit.co)
-  - `mixkit-soap-bubble-sound-2925.wav` - Bubble effects
-  - `mixkit-ow-exclamation-of-pain-2204.wav` - Player damage sounds
-  - `mixkit-winning-a-coin-video-game-2069.wav` - Coin collection
-  - `mixkit-jumping-into-water-1304.wav` - Water splash effects
-  - License: Free for commercial use
-
-### Music Tracks
-- **"Lost Tides.wav"** - Ambient underwater music
-- **"Ocean Drifting.wav"** - Background ocean sounds
-- License: Check individual track licenses
-
-### 3D Models
-- **Aquatic Models** - Fish, sea creatures, and underwater props
-- Location: `Assets/AquaticModels/`
-- License: Check individual model licenses
-
-## 🔧 Configuration
-
-### Shark AI Settings
-The shark behavior can be customized in the Shark component:
-
-```csharp
-[Header("Shark Settings")]
-public float damageAmount = 75f;
-public float detectionRange = 8f;
-public float attackRange = 2f;
-public float chaseSpeed = 6f;
-public float patrolSpeed = 2f;
-
-[Header("Retreat Settings")]
-public float retreatSpeed = 8f;
-public float retreatDistance = 4f;
-public float retreatDuration = 2f;
-```
-
-### Water Physics
-Water effects are handled by:
-- **WaterVolume.cs** - Water collision and buoyancy
-- **UnderwaterFog.cs** - Underwater visual effects
-
-### Platform Generation
-Platform generation settings in `PlatformGenerator.cs`:
-- Platform count and spacing
-- Platform types (normal, bouncy, moving)
-- Hazard placement
-- Collectible distribution
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-**Unity Version Compatibility**
-- Ensure you're using Unity 2022.3 LTS or later
-- The project uses URP 17.2.0 and Input System 1.14.1
-
-**Missing Packages**
-- If packages are missing, go to `Window > Package Manager`
-- Install any missing packages listed in `Packages/manifest.json`
-
-**Audio Issues**
-- Check that audio files are properly imported
-- Verify AudioManager is present in the scene
-
-**Performance Issues**
-- Reduce water particle effects in UnderwaterFog component
-- Lower platform generation count for better performance
-- Disable unnecessary post-processing effects
-
-### Build Issues
-
-**Platform-Specific Settings**
-- For mobile: Switch skybox shaders to Mobile/Skybox
-- For WebGL: Reduce texture quality and particle effects
-- For console: Optimize lighting and shadow settings
-
-## 🎮 Game Features
-
-### Level 1: Shallow Waters
-- Introduction to basic mechanics
-- Simple platforming challenges
-- First encounter with sharks
-- Oxygen management tutorial
-
-### Level 2: Deep Ocean
-- Advanced platforming
-- Multiple shark encounters
-- Complex oxygen management
-- Hidden treasures and secrets
-
-### Collectibles
-- **Coins** - Basic currency
-- **Health Pickups** - Restore health
-- **Oxygen Bubbles** - Extend underwater time
-- **Special Treasures** - High-value items
-
-### Hazards
-- **Sharks** - Aggressive predators with retreat behavior
-- **Fish Traps** - Stationary hazards
-- **Oxygen Depletion** - Time pressure underwater
-- **Falling** - Platform gaps and edges
-
-## 🔄 Recent Updates
-
-### Shark Retreat Behavior
-- Sharks now retreat briefly after attacking players
-- Configurable retreat distance, speed, and duration
-- More realistic predator behavior
-- Gives players time to react after being attacked
-
-## 📝 Development Notes
-
-### Script Architecture
-- **Singleton Pattern** used for managers (HealthManager, AudioManager)
-- **State Machine** for AI behaviors (Shark states: Patrolling, Chasing, Attacking, Retreating, Returning)
-- **Event System** for UI updates and game events
-- **Coroutines** for timed behaviors and effects
-
-### Performance Considerations
-- Object pooling for frequently spawned objects
-- LOD system for distant objects
-- Efficient water rendering with URP
-- Optimized particle systems
-
-## 📄 License
-
-This project uses various assets with different licenses:
-- **Code**: Check individual script headers
-- **Assets**: See external assets section above
-- **Music**: Check individual track licenses
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🤝 Contributing
 
 1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
 ## 📞 Support
 
-For issues, questions, or contributions:
-- Check the troubleshooting section above
-- Review Unity documentation for URP and Input System
-- Contact the development team
+If you encounter any issues or have questions:
+1. Check the existing issues in the GitHub repository
+2. Create a new issue with detailed information
+3. Include Unity version and platform information
+
+## 🎯 Roadmap
+
+- [ ] Additional levels
+- [ ] More sea creatures
+- [ ] Power-ups and special abilities
+- [ ] Multiplayer support
+- [ ] Mobile platform support
+- [ ] Enhanced visual effects
 
 ---
 
-**Enjoy exploring the depths!** 🌊
+**Enjoy exploring the depths of fortune!** 🌊🐠
